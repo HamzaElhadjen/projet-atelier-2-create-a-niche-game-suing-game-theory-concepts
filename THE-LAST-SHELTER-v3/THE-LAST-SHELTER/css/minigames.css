@@ -1,0 +1,53 @@
+#mini{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:62cqw;max-height:92cqh;overflow:auto;padding:1.4cqw 2cqw;z-index:80;color:var(--ink);background:var(--paper);border:.35cqw solid var(--ink);border-radius:1.2cqw;box-shadow:0 .8cqw 0 rgba(0,0,0,.35);font-size:1.45cqw}
+#mini h3{margin:0 0 .5cqw;font-size:1.7cqw}
+#mini p{margin:.4cqw 0;line-height:1.35}
+.opts{display:flex;gap:1cqw;margin:.9cqw 0}
+.opts button{flex:1;text-align:center;font-size:1.5cqw;padding:1.1cqw .8cqw}
+.opts button:disabled{opacity:.55;cursor:default}
+.res{min-height:3.4cqw;font-weight:700}
+.mx{border-collapse:collapse;width:100%;font-size:1.2cqw;margin-top:.6cqw}
+.mx th,.mx td{border:.12cqw solid rgba(29,26,26,.4);padding:.35cqw .6cqw;text-align:center}
+.mx td.eq{outline:.3cqw solid #2f6fe0;outline-offset:-.3cqw}
+.mx td.hit{background:#ffe27a}
+.legend{font-size:1.05cqw;opacity:.8}
+.lesson{padding:.7cqw 1cqw;background:#ffe9ab;border-left:.6cqw solid var(--ink);border-radius:.4cqw}
+.rps{position:relative;display:flex;justify-content:space-between;height:15cqw;margin:.6cqw 0}
+.hand{width:15cqw}
+.hand.r svg{transform:scaleX(-1)}
+.hand.bump{animation:bump .4s ease-in-out 3}
+.opts button .mini{display:block;width:5cqw;margin:0 auto .3cqw}
+.hs{display:flex;justify-content:space-around;margin:.6cqw 0}
+.hs .col{display:flex;flex-direction:column;align-items:center;gap:.8cqw;width:24cqw}
+.hh{width:9cqw;transition:transform .5s}
+.hh.wig{animation:wig .35s infinite}
+.hh.pick{transform:translateY(60%) scale(1.15)}
+.mine{position:relative;width:100%;padding:.8cqw;font:inherit;font-size:1.3cqw;text-align:center;color:var(--ink);background:#ffe9ab;border:.2cqw solid var(--ink);border-radius:.8cqw;cursor:pointer}
+.mine:disabled{cursor:default}
+.mine .hand-btn{display:block;width:7cqw;margin:0 auto}
+.mine .candy{display:none;position:absolute;left:50%;top:1.6cqw;width:2.4cqw;height:2.4cqw;transform:translateX(-50%);border:.2cqw solid var(--ink);border-radius:50%;background:#ff4f8b}
+.mine.open .candy{display:block}
+.tip{text-align:center;opacity:.8}
+.shelf{position:relative;height:17cqw;margin:.6cqw 0;overflow:hidden;border:.25cqw solid var(--ink);border-radius:.8cqw;background:#e9f0e1}
+.board{position:absolute;left:0;right:0;bottom:3cqw;height:1cqw;border:.2cqw solid var(--ink);background:#8a5a3b}
+.pack{position:absolute;left:50%;bottom:4cqw;width:8cqw;height:9cqw;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4cqw;padding-top:.8cqw;border:.25cqw solid var(--ink);border-radius:.6cqw;background:#e8a526;color:var(--ink);transition:left .8s}
+.pack i{width:2cqw;height:2cqw;border:.15cqw solid var(--ink);border-radius:50%;background:#b8793a}
+.shelf.takeme .pack{left:30%}
+.shelf.takehim .pack{left:70%}
+.shelf.torn .pack{animation:shake .25s 4;background:#c98a3a}
+.arm{bottom:6cqw;width:16cqw;height:3.4cqw;border:.2cqw solid var(--ink);border-radius:2cqw;background:#f0c9a0;transition:transform .8s}
+.arm.am{left:-14cqw}
+.arm.an{right:-14cqw;background:#cfa07a}
+.shelf.me .am{transform:translateX(30cqw)}
+.shelf.him .an{transform:translateX(-30cqw)}
+.ticket{position:relative;margin:.6cqw auto;width:34cqw;padding:1.2cqw 1.6cqw;border:.2cqw dashed var(--ink);background:#fff;font-family:monospace;text-align:center}
+.ticket p{margin:.5cqw 0;font-size:1.7cqw}
+.stamp{position:absolute;right:-1cqw;top:35%;padding:.3cqw 1cqw;border:.3cqw solid;border-radius:.6cqw;font-weight:900;font-size:1.8cqw;transform:rotate(-6deg);animation:pop .3s both;background:rgba(255,255,255,.9)}
+.stamp.yes{color:#1f8a3b}.stamp.no{color:#c4302b}
+.opts .pass{flex:.5;font-size:1.2cqw;background:#e8e2d0}
+.park{position:relative;height:16cqw;margin:.6cqw 0;overflow:hidden;border:.25cqw solid var(--ink);border-radius:.8cqw;background:linear-gradient(#bfe3f5 0 25%,#8e8e88 25%)}
+.park::before,.park::after{content:"";position:absolute;bottom:0;width:.4cqw;height:60%;background:#fff}
+.park::before{left:12%}.park::after{left:52%}
+.park .car{left:20%;bottom:12%;width:30%;height:34%}
+.booth{position:absolute;right:4%;bottom:8%;width:26%;height:60%;padding:.6cqw;border:.25cqw solid var(--ink);border-radius:.6cqw;background:#3b5a78;color:#fff;font-size:1.2cqw;text-align:center}
+.mon{height:55%;margin-bottom:.4cqw;border:.2cqw solid var(--ink);background:#10202e}
+.mon.on{background:#7cf0a0}.mon.off{background:#46505a}

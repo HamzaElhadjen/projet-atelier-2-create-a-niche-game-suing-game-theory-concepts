@@ -1,0 +1,12 @@
+@keyframes bob{50%{transform:translateY(-1.2%)}}
+@keyframes walk{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-3%) rotate(2deg)}}
+@keyframes swing{to{transform:rotate(-35deg)}}
+@keyframes hop{50%{transform:translateX(-50%) translateY(-25%)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes talk{50%{transform:scaleY(.35)}}
+@keyframes gesture{50%{transform:rotate(-32deg)}}
+@keyframes bump{50%{transform:translateY(-22%)}}
+@keyframes wig{25%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}}
+@keyframes shake{25%{transform:translateX(-52%) rotate(-6deg)}75%{transform:translateX(-48%) rotate(6deg)}}
+@keyframes pop{from{transform:scale(2.4) rotate(-12deg);opacity:0}to{transform:scale(1) rotate(-6deg);opacity:1}}
+@media (prefers-reduced-motion:reduce){.rig,.eye,.m-talk,.arm-r,.arm-l,.npc.todo::before{animation:none!important}}
