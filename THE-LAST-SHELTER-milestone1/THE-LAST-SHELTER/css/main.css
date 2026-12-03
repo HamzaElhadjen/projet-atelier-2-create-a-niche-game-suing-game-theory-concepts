@@ -1,0 +1,22 @@
+:root{--lamp:#ffcf70;--ink:#10162c;--paper:#fff6dd;--wood:#8a5a3b;--ui:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:grid;place-items:center;background:#080c18;color:var(--paper);font-family:var(--ui)}
+[hidden]{display:none!important}
+#game{position:relative;width:min(100vw,calc(100vh*16/9));aspect-ratio:16/9;overflow:hidden;container-type:size;background:#4f8f8a}
+#world{position:absolute;inset:0;background:linear-gradient(#4f8f8a 0 63%,#3c716d 63%);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+#game.focused #world{transform:scale(1.55);transform-origin:var(--fx,50%) 78%}
+#scoreboard{position:absolute;top:1.5cqw;right:1.5cqw;width:19cqw;padding:1cqw 1.2cqw;z-index:60;font-size:1.15cqw;border-radius:1cqw;background:rgba(16,22,44,.84);border:.15cqw solid rgba(255,207,112,.45)}
+#scoreboard h2{margin:0 0 .6cqw;font-size:1.4cqw;color:var(--lamp)}
+#scoreboard ol{list-style:none;margin:0;padding:0;display:grid;gap:.35cqw}
+#scoreboard li{display:grid;grid-template-columns:1.4cqw 1fr 4cqw 2.4cqw;align-items:center;gap:.5cqw}
+#scoreboard li.me{color:var(--lamp);font-weight:700}
+#scoreboard .rel{height:.5cqw;border-radius:1cqw;background:linear-gradient(90deg,#ff6b4a var(--v),rgba(255,255,255,.18) 0)}
+#scoreboard .sc{text-align:right;font-weight:700}
+#scoreboard p{margin:.6cqw 0 0;opacity:.75}
+#hint{position:absolute;left:50%;bottom:2cqw;transform:translateX(-50%);margin:0;padding:.7cqw 1.6cqw;z-index:60;font-size:1.4cqw;border-radius:2cqw;background:rgba(16,22,44,.8)}
+#speech{position:absolute;left:50%;bottom:2.5cqw;transform:translateX(-50%);width:62cqw;padding:1.3cqw 1.8cqw;z-index:70;color:var(--ink);background:var(--paper);border-radius:1.4cqw;border-left:1cqw solid var(--c,var(--lamp))}
+#speech strong{font-size:1.5cqw}
+#speech p{margin:.5cqw 0 0;min-height:4.4cqw;font-size:1.7cqw;line-height:1.35}
+#speech button{margin-top:.6cqw;padding:.5cqw 1.2cqw;font:inherit;font-size:1.2cqw;border:0;border-radius:.8cqw;background:var(--ink);color:var(--paper);cursor:pointer}
+#speech button:focus-visible{outline:.25cqw solid var(--lamp);outline-offset:.2cqw}

@@ -1,0 +1,11 @@
+@keyframes bob{50%{transform:translateY(-1.2%)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes talk{50%{transform:scaleY(.35)}}
+@keyframes gesture{50%{transform:rotate(-32deg)}}
+@keyframes pulse{50%{opacity:.45}}
+@keyframes sway{to{transform:rotate(9deg)}}
+@keyframes fall{from{transform:translateY(0) rotate(10deg)}to{transform:translateY(900%) rotate(10deg)}}
+@keyframes flash{0%,92%,100%{opacity:0}93%{opacity:.5}94%{opacity:.1}95%{opacity:.35}97%{opacity:0}}
+@keyframes bolt{0%,92%,97%,100%{opacity:0}93%,95%{opacity:1}}
+@keyframes flicker{0%,100%{filter:brightness(1)}50%{filter:brightness(.88)}}
+@media (prefers-reduced-motion:reduce){.drop,.tree,#flash,.bolt,#lantern,.rig,.eye,.m-talk,.arm-r{animation:none!important}}

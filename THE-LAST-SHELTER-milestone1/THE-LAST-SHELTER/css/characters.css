@@ -1,0 +1,35 @@
+.npc{position:absolute;height:46%;aspect-ratio:120/190;transform:translateX(-50%);padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;transition:filter .5s}
+.npc:focus-visible{outline:.3cqw dashed var(--lamp);outline-offset:.5cqw}
+.npc svg{width:100%;height:100%;overflow:visible;transition:transform .3s}
+.npc:hover svg{transform:translateY(-1.5%) scale(1.03)}
+#game.focused .npc:not(.active){filter:brightness(.5) saturate(.6)}
+.rig{animation:bob 3.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+.tag{position:absolute;left:50%;top:-9%;display:flex;gap:.5cqw;align-items:baseline;transform:translateX(-50%);white-space:nowrap;padding:.3cqw 1cqw;border-radius:.8cqw;background:var(--c);color:var(--ink);font-size:1.2cqw;opacity:0;pointer-events:none;transition:opacity .2s}
+.tag b{font-size:1.5cqw}
+.npc:hover .tag,.npc:focus-visible .tag{opacity:1}
+#game.focused .tag{opacity:0}
+.m{display:none}
+.npc[data-mood=idle] .m-idle,.npc[data-mood=think] .m-idle,.npc[data-mood=happy] .m-happy,.npc[data-mood=sad] .m-sad,.npc[data-mood=talk] .m-talk{display:inline}
+.m-idle,.m-sad{fill:none;stroke:#7a1f2b;stroke-width:3;stroke-linecap:round}
+.m-happy,.m-talk{fill:#7a1f2b}
+.m-talk{transform-box:fill-box;transform-origin:center}
+.cheek{opacity:0;transition:opacity .3s}
+.npc[data-mood=happy] .cheek{opacity:1}
+.eye{fill:#1b1b2b;transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+.npc[data-mood=happy] .eye{animation:none;transform:scaleY(.45)}
+.brow{stroke:#3a2a22;stroke-width:3;stroke-linecap:round;transform-box:fill-box;transform-origin:center;transition:transform .3s}
+.npc[data-mood=sad] .brow-l{transform:rotate(-16deg)}
+.npc[data-mood=sad] .brow-r{transform:rotate(16deg)}
+.npc[data-mood=happy] .brow{transform:translateY(-2px)}
+.npc[data-mood=think] .brow-r{transform:translateY(-3px) rotate(-10deg)}
+.arm,.head{transition:transform .35s}
+.arm-l{transform-origin:36px 84px}
+.arm-r{transform-origin:84px 84px}
+.head{transform-origin:60px 72px}
+.npc[data-mood=happy] .arm-l{transform:rotate(150deg)}
+.npc[data-mood=happy] .arm-r{transform:rotate(-150deg)}
+.npc[data-mood=think] .head{transform:rotate(-7deg)}
+.npc[data-mood=sad] .head{transform:translateY(3px) rotate(3deg)}
+.npc[data-mood=talk] .m-talk{animation:talk .28s ease-in-out infinite}
+.npc[data-mood=talk] .arm-r{animation:gesture .7s ease-in-out infinite}
+.npc[data-mood=think]::after{content:"...";position:absolute;right:-20%;top:-2%;padding:.1cqw 1cqw;border-radius:1cqw;background:#fff;color:var(--ink);font-size:2cqw;font-weight:700;animation:pulse 1s infinite}
